@@ -72,7 +72,7 @@ if(isset($_POST['login']))
 
 <div class="login-box">
 
-<h2>Expense Tracker Login</h2>
+<h2>Login</h2>
 
 <?php
 if(isset($error))
